@@ -1,5 +1,29 @@
 It would be great, if the website would have:
 
-- Event Page
-- - Date
-- - Description
+### Events
+- Date
+- Description
+- Photo
+- Link to FB Event
+- Event Report
+
+### People
+- Image
+- Text
+- Involved in which Projects
+- Involved in which Workshops
+- Wordpress BioClub Account
+
+### Projects
+- Description
+- People Involved
+- Project Updates
+
+### Lab Equipement
+- What
+- How to
+- Location
+- Owned by
+
+# Blog/News
+Any BioClub Member can write a News/Blog post
