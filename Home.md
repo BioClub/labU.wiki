@@ -1,1 +1,1 @@
-Welcome to the BioClub-Wordpress-Theme wiki!
+[Website Wish List]()
