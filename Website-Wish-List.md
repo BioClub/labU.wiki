@@ -8,6 +8,11 @@ It would be great, if the website would have:
 - Friends / Similar Hackerspaces
 - List Open Calls
 
+### Residencies
+- Past
+- Upcoming
+- How to do a residency at BioClub
+
 ### Events
 - Date
 - Description
