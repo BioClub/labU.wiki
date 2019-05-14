@@ -1,5 +1,10 @@
 It would be great, if the website would have:
 
+### About BioClub
+- History
+- Members
+- Friends / Similar Hackerspaces
+
 ### Events
 - Date
 - Description
