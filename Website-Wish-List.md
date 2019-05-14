@@ -6,6 +6,7 @@ It would be great, if the website would have:
 - History
 - Members
 - Friends / Similar Hackerspaces
+- List Open Calls
 
 ### Events
 - Date
